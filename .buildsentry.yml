@@ -1,0 +1,7 @@
+python_version: "3.12"
+install_cmd: "pip install pytest==8.3.4"
+test_paths:
+  - tests
+timeouts:
+  build_seconds: 180
+  test_seconds: 60
